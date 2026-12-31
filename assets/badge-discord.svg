@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="26" role="img" aria-label="discord: prostone_hel">
+<clipPath id="r"><rect width="156" height="26" rx="7"/></clipPath>
+<g clip-path="url(#r)"><rect width="62" height="26" fill="#1f2033"/><rect x="62" width="94" height="26" fill="#a9b4ff"/></g>
+<g font-family="Segoe UI,Verdana,sans-serif" font-size="12" font-weight="700" text-anchor="middle">
+<text x="31.0" y="17.5" fill="#e8eaf6" textLength="40" lengthAdjust="spacingAndGlyphs">discord</text>
+<text x="109.0" y="17.5" fill="#140e0a" textLength="72" lengthAdjust="spacingAndGlyphs">prostone_hel</text>
+</g></svg>
